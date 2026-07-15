@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="template_primary">#FF31789B</color>
+    <color name="template_primary_dark">#FFBCD2DC</color>
+    <color name="template_background">#FFFCFCFD</color>
+    <color name="template_background_dark">#FF0E0F10</color>
+    <color name="template_splash_icon">#FF31789B</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
